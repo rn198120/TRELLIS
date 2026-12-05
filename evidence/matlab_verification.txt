@@ -1,0 +1,30 @@
+﻿=== MATLAB R2026b PHASE 1 VERIFICATION LOG ===
+Timestamp: 2026-12-05 17:13:09 +05:30
+Executable Invoked: C:\Program Files\MATLAB\R2026b\bin\matlab.exe
+Note: Bare 'matlab' on system PATH resolves to older unlicensed R2026a; R2026b invoked explicitly.
+
+MATLAB Version: 26.2.0.3476561 (R2026b) Update 3
+MATLAB Root: C:\Program Files\MATLAB\R2026b
+license(MATLAB): 1
+license(Communication_Toolbox): 1
+Installed Product: MATLAB (26.2)
+Installed Product: MATLAB Copilot (26.2)
+exist(poly2trellis)=0 exist(convenc)=0 exist(vitdec)=0
+Arithmetic test sum(1:5)=15
+Headless figure saved=1
+
+=== COMMUNICATIONS TOOLBOX VERIFICATION (POST-INSTALL) ===
+Timestamp: 2026-12-05 18:03:36 +05:30
+Executable: C:\Program Files\MATLAB\R2026b\bin\matlab.exe
+MATLAB Version: 26.2.0.3476561 (R2026b) Update 3
+license(MATLAB): 1
+license(Communication_Toolbox): 1
+Installed Product: Communications Toolbox (26.2)
+Installed Product: DSP System Toolbox (26.2)
+Installed Product: MATLAB (26.2)
+Installed Product: MATLAB Copilot (26.2)
+Installed Product: Signal Processing Toolbox (26.2)
+exist(poly2trellis)=2 exist(convenc)=2 exist(vitdec)=2
+poly2trellis(3,[7 5]) numStates=4
+convenc([1 0 1 1 0 0]) = 111000010111
+vitdec(c, t, 6, 'term', 'hard') = 101100

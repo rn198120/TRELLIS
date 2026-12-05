@@ -1,0 +1,8 @@
+# System Assumptions and Limitations
+
+1. **Hard-Decision Quantization Loss:** The demodulator slices received samples at `y = 0` into 1-bit hard decisions before Viterbi decoding. Soft-decision decoding (using unquantized LLRs / Euclidean distance) typically achieves ~2 dB additional coding gain and is outside the mandatory primary scope.
+2. **Short Constraint Length (`K = 3`):** With only 4 states and $d_{\text{free}} = 5$, guaranteed correction is 2 errors per trellis span; dense burst errors (Scenario 4) overwhelm the decoder.
+3. **Termination Overhead:** Appending 2 zero tail bits reduces effective rate to $R_{\text{eff}} = L / (2(L+2))$ (`0.333` at $L=4$, `0.499` at $L=1000$).
+4. **Full-Frame Traceback:** Survivor paths are stored across the full terminated block rather than truncated sliding-window streaming (`~5K`).
+5. **Monte Carlo Sample Floor & Correlated Viterbi Error Events:** At high SNR (`9–10 dB` in MATLAB with `1,000,000` bits, `10 dB` in Python with `1,500,000` bits), zero errors were observed. We report `0` errors alongside an **approximate 95% Poisson upper-bound estimate (`3/N`)** instead of fabricating tiny nonzero BER values. Because Viterbi decoding errors occur in correlated bursts (multi-bit error events along diverging/re-merging trellis paths) rather than independent bit flips, `3/N` is only an approximate bit-level estimate; an exact confidence bound depends on the distribution of error-event weights.
+6. **System PATH Order on Multi-Version Hosts:** On machines with multiple MATLAB versions installed, bare `matlab` on `PATH` may resolve to an older unlicensed installation; launch your licensed MATLAB version (e.g., R2026b with Communications Toolbox) explicitly.

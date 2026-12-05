@@ -1,0 +1,190 @@
+{
+  "metadata": {
+    "engine": "MATLAB 26.2.0.3476561 (R2026b) Update 3",
+    "code": "Rate 1/2, K=3, Generator (7, 5) Octal",
+    "decoder": "Custom Hard-Decision Viterbi (Hamming Distance, Terminated)",
+    "bits_per_frame": 1000,
+    "effective_rate": 0.499001996007984,
+    "min_bits_per_point": 150000,
+    "max_bits_per_point": 1.0E+6,
+    "target_errors_per_point": 200,
+    "seed": 2026,
+    "elapsed_seconds": 37.35
+  },
+  "points": [
+    {
+      "eb_n0_db": 0,
+      "num_frames": 150,
+      "num_info_bits": 150000,
+      "coded_bit_errors": 29731,
+      "coded_ber": 0.19820666666666667,
+      "coded_zero_errors": false,
+      "coded_upper_bound_95": 2E-5,
+      "uncoded_bit_errors": 12003,
+      "uncoded_ber": 0.08002,
+      "theoretical_uncoded_ber": 0.078649603525142567,
+      "channel_bit_errors": 47711,
+      "channel_ber": 0.15871922821024617
+    },
+    {
+      "eb_n0_db": 1,
+      "num_frames": 150,
+      "num_info_bits": 150000,
+      "coded_bit_errors": 19289,
+      "coded_ber": 0.12859333333333334,
+      "coded_zero_errors": false,
+      "coded_upper_bound_95": 2E-5,
+      "uncoded_bit_errors": 8352,
+      "uncoded_ber": 0.05568,
+      "theoretical_uncoded_ber": 0.056281951976541456,
+      "channel_bit_errors": 39152,
+      "channel_ber": 0.13024617431803059
+    },
+    {
+      "eb_n0_db": 2,
+      "num_frames": 150,
+      "num_info_bits": 150000,
+      "coded_bit_errors": 11118,
+      "coded_ber": 0.07412,
+      "coded_zero_errors": false,
+      "coded_upper_bound_95": 2E-5,
+      "uncoded_bit_errors": 5544,
+      "uncoded_ber": 0.03696,
+      "theoretical_uncoded_ber": 0.037506128358925979,
+      "channel_bit_errors": 31420,
+      "channel_ber": 0.10452428476380572
+    },
+    {
+      "eb_n0_db": 3,
+      "num_frames": 150,
+      "num_info_bits": 150000,
+      "coded_bit_errors": 5013,
+      "coded_ber": 0.03342,
+      "coded_zero_errors": false,
+      "coded_upper_bound_95": 2E-5,
+      "uncoded_bit_errors": 3408,
+      "uncoded_ber": 0.02272,
+      "theoretical_uncoded_ber": 0.022878407561085324,
+      "channel_bit_errors": 23950,
+      "channel_ber": 0.079673985362608113
+    },
+    {
+      "eb_n0_db": 4,
+      "num_frames": 150,
+      "num_info_bits": 150000,
+      "coded_bit_errors": 1601,
+      "coded_ber": 0.010673333333333333,
+      "coded_zero_errors": false,
+      "coded_upper_bound_95": 2E-5,
+      "uncoded_bit_errors": 1831,
+      "uncoded_ber": 0.012206666666666666,
+      "theoretical_uncoded_ber": 0.012500818040737556,
+      "channel_bit_errors": 17060,
+      "channel_ber": 0.056753160345974718
+    },
+    {
+      "eb_n0_db": 5,
+      "num_frames": 150,
+      "num_info_bits": 150000,
+      "coded_bit_errors": 434,
+      "coded_ber": 0.0028933333333333333,
+      "coded_zero_errors": false,
+      "coded_upper_bound_95": 2E-5,
+      "uncoded_bit_errors": 873,
+      "uncoded_ber": 0.00582,
+      "theoretical_uncoded_ber": 0.00595386714777866,
+      "channel_bit_errors": 11095,
+      "channel_ber": 0.036909514304723882
+    },
+    {
+      "eb_n0_db": 6,
+      "num_frames": 282,
+      "num_info_bits": 282000,
+      "coded_bit_errors": 201,
+      "coded_ber": 0.00071276595744680855,
+      "coded_zero_errors": false,
+      "coded_upper_bound_95": 1.0638297872340426E-5,
+      "uncoded_bit_errors": 661,
+      "uncoded_ber": 0.0023439716312056739,
+      "theoretical_uncoded_ber": 0.0023882907809328075,
+      "channel_bit_errors": 12947,
+      "channel_ber": 0.02290985405076372
+    },
+    {
+      "eb_n0_db": 7,
+      "num_frames": 1000,
+      "num_info_bits": 1.0E+6,
+      "coded_bit_errors": 91,
+      "coded_ber": 9.1E-5,
+      "coded_zero_errors": false,
+      "coded_upper_bound_95": 3E-6,
+      "uncoded_bit_errors": 790,
+      "uncoded_ber": 0.00079,
+      "theoretical_uncoded_ber": 0.00077267481537844445,
+      "channel_bit_errors": 25262,
+      "channel_ber": 0.012605788423153692
+    },
+    {
+      "eb_n0_db": 8,
+      "num_frames": 1000,
+      "num_info_bits": 1.0E+6,
+      "coded_bit_errors": 13,
+      "coded_ber": 1.3E-5,
+      "coded_zero_errors": false,
+      "coded_upper_bound_95": 3E-6,
+      "uncoded_bit_errors": 207,
+      "uncoded_ber": 0.000207,
+      "theoretical_uncoded_ber": 0.00019090777407599314,
+      "channel_bit_errors": 12091,
+      "channel_ber": 0.006033433133732535
+    },
+    {
+      "eb_n0_db": 9,
+      "num_frames": 1000,
+      "num_info_bits": 1.0E+6,
+      "coded_bit_errors": 0,
+      "coded_ber": 0,
+      "coded_zero_errors": true,
+      "coded_upper_bound_95": 3E-6,
+      "uncoded_bit_errors": 31,
+      "uncoded_ber": 3.1E-5,
+      "theoretical_uncoded_ber": 3.3627228419617492E-5,
+      "channel_bit_errors": 4838,
+      "channel_ber": 0.0024141716566866266
+    },
+    {
+      "eb_n0_db": 10,
+      "num_frames": 1000,
+      "num_info_bits": 1.0E+6,
+      "coded_bit_errors": 0,
+      "coded_ber": 0,
+      "coded_zero_errors": true,
+      "coded_upper_bound_95": 3E-6,
+      "uncoded_bit_errors": 5,
+      "uncoded_ber": 5E-6,
+      "theoretical_uncoded_ber": 3.872108215522037E-6,
+      "channel_bit_errors": 1524,
+      "channel_ber": 0.00076047904191616769
+    }
+  ],
+  "coding_gains": [
+    {
+      "target_ber": 0.01,
+      "uncoded_eb_n0_db": 4.269,
+      "coded_eb_n0_db": 4.05,
+      "coding_gain_db": 0.219
+    },
+    {
+      "target_ber": 0.001,
+      "uncoded_eb_n0_db": 6.783,
+      "coded_eb_n0_db": 5.758,
+      "coding_gain_db": 1.025
+    },
+    {
+      "target_ber": 0.0001,
+      "uncoded_eb_n0_db": 8.383,
+      "coded_eb_n0_db": 6.954,
+      "coding_gain_db": 1.429
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "console_errors": [],
+  "page_errors": [],
+  "checks": [
+    {
+      "name": "Overview loaded",
+      "ok": true
+    },
+    {
+      "name": "Encoder step interaction",
+      "ok": true
+    },
+    {
+      "name": "Validation Comm Toolbox passed (0 skipped)",
+      "ok": true
+    }
+  ],
+  "overflows": []
+}

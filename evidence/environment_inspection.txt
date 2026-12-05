@@ -1,0 +1,63 @@
+﻿=== ENVIRONMENT INSPECTION LOG ===
+Timestamp: 2026-12-05 16:31:59 +05:30
+OS: Microsoft Windows NT 10.0.26200.0
+Computer Architecture: AMD64
+
+=== PYTHON 3.13 ===
+Python 3.13.3
+Executable: <USER_HOME>\AppData\Local\Programs\Python\Python313\python.exe
+
+=== NODE / NPM ===
+Node: v24.16.0
+npm.cmd: 11.13.0
+
+=== BROWSER ===
+C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+
+=== MATLAB R2026a CHECK ===
+Path: C:\Program Files\MATLAB\R2026a\bin\matlab.exe
+Toolboxes on disk: 
+comm, dsp, matlab, matlabtest, signal
+Execution attempt:
+MathWorks Licensing Error 1
+System.Management.Automation.RemoteException
+Unable to find a license for MATLAB.
+Check the path to your license file.
+System.Management.Automation.RemoteException
+For help with this issue, see this support article: 
+https://www.mathworks.com/support/lme/1
+System.Management.Automation.RemoteException
+Details for Support
+Feature: MATLAB
+License: <USER_HOME>\AppData\Roaming\MathWorks\MATLAB\R2026a_licenses;C:\Program Files\MATLAB\R2026a\licenses\license.dat;C:\Program Files\MATLAB\R2026a\licenses
+Error Code: -1.2
+ERROR: MATLAB error Exit Status: 0x00000001
+
+=== UPDATE: MATLAB R2026b INSTALLED & LICENSED ===
+Timestamp: 2026-12-05 17:13:30 +05:30
+Executable: C:\Program Files\MATLAB\R2026b\bin\matlab.exe
+MATLAB Version: 26.2.0.3476561 (R2026b) Update 3
+MATLAB Root: C:\Program Files\MATLAB\R2026b
+license(MATLAB): 1
+license(Communication_Toolbox): 1
+Installed Product: MATLAB (26.2)
+Installed Product: MATLAB Copilot (26.2)
+exist(poly2trellis)=0 exist(convenc)=0 exist(vitdec)=0
+Arithmetic test sum(1:5)=15
+Headless figure saved=1
+
+=== COMMUNICATIONS TOOLBOX VERIFICATION (POST-INSTALL) ===
+Timestamp: 2026-12-05 18:03:36 +05:30
+Executable: C:\Program Files\MATLAB\R2026b\bin\matlab.exe
+MATLAB Version: 26.2.0.3476561 (R2026b) Update 3
+license(MATLAB): 1
+license(Communication_Toolbox): 1
+Installed Product: Communications Toolbox (26.2)
+Installed Product: DSP System Toolbox (26.2)
+Installed Product: MATLAB (26.2)
+Installed Product: MATLAB Copilot (26.2)
+Installed Product: Signal Processing Toolbox (26.2)
+exist(poly2trellis)=2 exist(convenc)=2 exist(vitdec)=2
+poly2trellis(3,[7 5]) numStates=4
+convenc([1 0 1 1 0 0]) = 111000010111
+vitdec(c, t, 6, 'term', 'hard') = 101100

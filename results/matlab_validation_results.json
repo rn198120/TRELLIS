@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-12-05T18:21:38",
+  "matlab_version": "26.2.0.3476561 (R2026b) Update 3",
+  "matlab_root": "C:\\Program Files\\MATLAB\\R2026b",
+  "matlab_license_active": true,
+  "comm_toolbox_license_active": true,
+  "comm_toolbox_installed": true,
+  "d_free_verified": 5,
+  "summary": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0
+  },
+  "checks": [
+    {
+      "id": "M-ENC-01",
+      "category": "MATLAB Encoder",
+      "name": "Known Vector 1011 (Unterminated & Terminated)",
+      "status": "PASSED",
+      "expected": "Unterm=11100001, Term=111000010111, FinalState=00",
+      "observed": "Unterm=11100001, Term=111000010111, FinalState=00"
+    },
+    {
+      "id": "M-ENC-02",
+      "category": "MATLAB Encoder",
+      "name": "All 8 State-Input Transitions",
+      "status": "PASSED",
+      "expected": "Exact match on all 8 (state, input) -> (output, nextState) entries",
+      "observed": "8/8 transitions verified=1"
+    },
+    {
+      "id": "M-TRE-01",
+      "category": "MATLAB Trellis",
+      "name": "Independent Graph-Search Proof of d_free = 5",
+      "status": "PASSED",
+      "expected": "d_free = 5 via shortest nonzero detour 00->...->00",
+      "observed": "d_free = 5 (path: 00->10->01->00, outputs: 11 10 11)"
+    },
+    {
+      "id": "M-VIT-01",
+      "category": "MATLAB Viterbi",
+      "name": "Error-Free Terminated Decoding (1011)",
+      "status": "PASSED",
+      "expected": "Decoded=1011, FinalPM=0",
+      "observed": "Decoded=1011, FinalPM=0"
+    },
+    {
+      "id": "M-VIT-02",
+      "category": "MATLAB Viterbi",
+      "name": "Exhaustive 1-Bit Error Correction (1011)",
+      "status": "PASSED",
+      "expected": "12/12 single-bit flips recovered",
+      "observed": "12/12 recovered"
+    },
+    {
+      "id": "M-VIT-03",
+      "category": "MATLAB Viterbi",
+      "name": "Exhaustive 2-Bit Error Correction (1011, d_free=5)",
+      "status": "PASSED",
+      "expected": "66/66 two-bit flips recovered",
+      "observed": "66/66 recovered"
+    },
+    {
+      "id": "M-VIT-04",
+      "category": "MATLAB Viterbi",
+      "name": "Random Sequences (50 frames) & Long Sequence (L=1000)",
+      "status": "PASSED",
+      "expected": "50/50 random frames + 1000-bit frame recovered cleanly",
+      "observed": "Random=50/50, L=1000 match=1"
+    },
+    {
+      "id": "M-CHN-01",
+      "category": "MATLAB Channel",
+      "name": "Low/High Noise Behavior & Uncoded BPSK Theory (4 dB)",
+      "status": "PASSED",
+      "expected": "Low-noise BER < High-noise BER; Uncoded @ 4dB ~ 0.01250",
+      "observed": "8dB BER=0.0000e+00 (sigma=0.399), 0dB BER=2.0300e-01 (sigma=1.001), Uncoded4dB=0.01258"
+    },
+    {
+      "id": "M-TBX-01",
+      "category": "MATLAB Comm Toolbox",
+      "name": "Cross-Validation vs poly2trellis / convenc / vitdec",
+      "status": "PASSED",
+      "expected": "Exact match vs poly2trellis(3,[7 5]), convenc, vitdec(..., 'term', 'hard') across 1011, 8 transitions, 12/12 1-err, 66/66 2-err, L=1000, & 50 noisy AWGN frames",
+      "observed": "Trellis=1, 1011=1, 1-err/2-err=1/1, L=1000=1, 50 noisy AWGN: exact=50, equal-metric ties=0, non-tie discrepancies=0"
+    }
+  ]
+}

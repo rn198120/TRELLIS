@@ -1,0 +1,34 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.coverage
+
+# Frontend dependencies & build artifacts
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.vite/
+
+# Credentials, secrets, and MathWorks licensing files
+.env
+.env.*
+*.lic
+*.dat
+*.pem
+*.p12
+*.key
+credentials*
+*secret*
+
+# Release archives & local logs
+PROJECT_REVIEW.zip
+TRELLIS_WINDOWS.zip
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

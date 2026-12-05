@@ -1,0 +1,47 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.13.3, pytest-9.2.0, pluggy-1.7.0 -- <PROJECT_ROOT>\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: <PROJECT_ROOT>
+plugins: anyio-4.16.0
+collecting ... collected 28 items
+
+tests/test_api.py::test_health_and_system_info PASSED                    [  3%]
+tests/test_api.py::test_encode_and_decode_endpoints PASSED               [  7%]
+tests/test_api.py::test_simulate_scenarios_and_validation_endpoints PASSED [ 10%]
+tests/test_api.py::test_security_cors_limits_and_path_traversal PASSED   [ 14%]
+tests/test_channel_and_system.py::test_bpsk_mapping_and_hard_decision PASSED [ 17%]
+tests/test_channel_and_system.py::test_awgn_statistics_and_rate_normalization PASSED [ 21%]
+tests/test_channel_and_system.py::test_uncoded_bpsk_matches_theoretical_ber PASSED [ 25%]
+tests/test_channel_and_system.py::test_reproducibility_with_fixed_seed PASSED [ 28%]
+tests/test_channel_and_system.py::test_demo_scenarios_1_to_4_verified PASSED [ 32%]
+tests/test_encoder.py::test_mandatory_1011_unterminated PASSED           [ 35%]
+tests/test_encoder.py::test_mandatory_1011_terminated PASSED             [ 39%]
+tests/test_encoder.py::test_all_eight_state_transitions PASSED           [ 42%]
+tests/test_encoder.py::test_output_length_and_termination[1] PASSED      [ 46%]
+tests/test_encoder.py::test_output_length_and_termination[2] PASSED      [ 50%]
+tests/test_encoder.py::test_output_length_and_termination[4] PASSED      [ 53%]
+tests/test_encoder.py::test_output_length_and_termination[15] PASSED     [ 57%]
+tests/test_encoder.py::test_output_length_and_termination[64] PASSED     [ 60%]
+tests/test_encoder.py::test_output_length_and_termination[250] PASSED    [ 64%]
+tests/test_encoder.py::test_all_zero_and_all_one_sequences PASSED        [ 67%]
+tests/test_encoder.py::test_invalid_inputs_rejected PASSED               [ 71%]
+tests/test_viterbi.py::test_error_free_decoding_mandatory PASSED         [ 75%]
+tests/test_viterbi.py::test_exhaustive_single_bit_errors_1011 PASSED     [ 78%]
+tests/test_viterbi.py::test_exhaustive_double_bit_errors_1011 PASSED     [ 82%]
+tests/test_viterbi.py::test_verified_multiple_error_correction PASSED    [ 85%]
+tests/test_viterbi.py::test_short_long_all_zero_all_one_and_random PASSED [ 89%]
+tests/test_viterbi.py::test_deterministic_tie_breaking PASSED            [ 92%]
+tests/test_viterbi.py::test_batch_numpy_matches_scalar_decoder_exactly PASSED [ 96%]
+tests/test_viterbi.py::test_invalid_decoder_inputs PASSED                [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\fastapi\telemetry\_api.py:10
+  <PROJECT_ROOT>\.venv\Lib\site-packages\fastapi\telemetry\_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber
+
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  <PROJECT_ROOT>\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 28 passed, 2 warnings in 1.81s ========================

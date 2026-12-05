@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-12-05T18:21:42",
+  "environment": {
+    "python_engine": "Active & Verified (Python 3.13)",
+    "local_matlab_detected": true,
+    "local_matlab_count": 3,
+    "local_matlab_note": "Detected 3 local MATLAB installation(s) on this computer.",
+    "saved_matlab_evidence_present": true,
+    "saved_matlab_version": "26.2.0.3476561 (R2026b) Update 3",
+    "saved_matlab_generated_at": "2026-12-05T18:21:38",
+    "saved_matlab_all_passed": true,
+    "saved_comm_toolbox_validated": true,
+    "matlab_binary_present": true,
+    "matlab_version": "26.2.0.3476561 (R2026b) Update 3",
+    "matlab_executable": true,
+    "matlab_comm_toolbox_licensed": true,
+    "matlab_comm_toolbox_installed": true,
+    "matlab_status_reason": "Saved evidence (2026-12-05T18:21:38): MATLAB 26.2.0.3476561 (R2026b) Update 3 & Communications Toolbox (poly2trellis, convenc, vitdec) executed and PASSED."
+  },
+  "summary": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0,
+    "skipped": 0,
+    "not_executed": 0
+  },
+  "checks": [
+    {
+      "id": "ENC-01",
+      "category": "Python Encoder",
+      "name": "Mandatory Test Vector (1011)",
+      "status": "PASSED",
+      "expected": "Unterm: 11 10 00 01 | Term: 11 10 00 01 01 11 (final state 00)",
+      "observed": "Unterm: 11 10 00 01 | Term: 11 10 00 01 01 11 (final 00)",
+      "notes": ""
+    },
+    {
+      "id": "ENC-02",
+      "category": "Python Encoder",
+      "name": "Complete 8-Transition State Table",
+      "status": "PASSED",
+      "expected": "8 valid transitions matching (7,5)_8 XOR logic",
+      "observed": "8 transitions verified, exact match=True",
+      "notes": ""
+    },
+    {
+      "id": "VIT-01",
+      "category": "Python Viterbi",
+      "name": "Exhaustive 1-Bit Error Correction (1011 frame)",
+      "status": "PASSED",
+      "expected": "12/12 single-bit flips corrected",
+      "observed": "12/12 corrected",
+      "notes": ""
+    },
+    {
+      "id": "VIT-02",
+      "category": "Python Viterbi",
+      "name": "Exhaustive 2-Bit Error Correction (1011 frame, d_free=5)",
+      "status": "PASSED",
+      "expected": "66/66 two-bit flips corrected",
+      "observed": "66/66 corrected",
+      "notes": ""
+    },
+    {
+      "id": "VIT-03",
+      "category": "Python Viterbi",
+      "name": "Scalar vs Vectorized Batch Decoder Equivalence",
+      "status": "PASSED",
+      "expected": "Bit-for-bit identical across 50 noisy random frames (including tie cases)",
+      "observed": "Exact match=True",
+      "notes": ""
+    },
+    {
+      "id": "CHN-01",
+      "category": "Python Channel",
+      "name": "AWGN Mean, Variance & Rate-1/2 Eb/N0 Scaling",
+      "status": "PASSED",
+      "expected": "Mean ~ 0, Variance = 0.501187 at Eb/N0=3 dB, R=0.5",
+      "observed": "Mean = -0.00005, Variance = 0.504422",
+      "notes": ""
+    },
+    {
+      "id": "CHN-02",
+      "category": "Python Channel",
+      "name": "Uncoded BPSK Simulated vs Theoretical BER (4 dB)",
+      "status": "PASSED",
+      "expected": "Theoretical BER = 0.012501",
+      "observed": "Simulated BER = 0.012705 (200,000 bits)",
+      "notes": ""
+    },
+    {
+      "id": "SYS-01",
+      "category": "System Pipeline",
+      "name": "Presentation Scenarios 1-4 Execution",
+      "status": "PASSED",
+      "expected": "S1: 0 err, S2: 1->0 err, S3: 3->0 err, S4: burst->residual err",
+      "observed": "S1=0, S2=1->0, S3=3->0, S4=6->1",
+      "notes": ""
+    },
+    {
+      "id": "MAT-01",
+      "category": "MATLAB R2026b",
+      "name": "MATLAB Custom Encoder, Viterbi, d_free=5 & Channel Suite",
+      "status": "PASSED",
+      "expected": "All custom MATLAB R2026b checks pass (1011, 8 transitions, d_free=5, 12/12 & 66/66 error correction, L=1000)",
+      "observed": "Executed in MATLAB 26.2.0.3476561 (R2026b) Update 3: 9 passed, 0 failed, d_free=5",
+      "notes": "Evidence saved in results/matlab_validation_results.json (2026-12-05T18:21:38)."
+    },
+    {
+      "id": "MAT-02",
+      "category": "MATLAB vs Python",
+      "name": "Cross-Engine Monte Carlo Coded BER Agreement (0..10 dB)",
+      "status": "PASSED",
+      "expected": "Max |\u0394 log10(BER)| < 0.12 decades across all points with >=50 errors",
+      "observed": "Max |\u0394 log10(BER)| = 0.077 decades across [0dB:0.1%, 1dB:1.2%, 2dB:3.6%, 3dB:6.7%, 4dB:3.9%, 5dB:0.7%, 6dB:10.0%, 7dB:16.3%]",
+      "notes": "Independent MATLAB twister RNG & Python PCG64 RNG converge to matching BER curves (<0.12 log10 decades)."
+    },
+    {
+      "id": "MAT-03",
+      "category": "MATLAB Comm Toolbox",
+      "name": "Cross-Validation vs poly2trellis / convenc / vitdec",
+      "status": "PASSED",
+      "expected": "Exact match vs poly2trellis(3,[7 5]), convenc, vitdec(..., 'term', 'hard') across 1011, 8 transitions, 12/12 1-err, 66/66 2-err, L=1000, & 50 noisy AWGN frames",
+      "observed": "Trellis=1, 1011=1, 1-err/2-err=1/1, L=1000=1, 50 noisy AWGN: exact=50, equal-metric ties=0, non-tie discrepancies=0",
+      "notes": ""
+    }
+  ]
+}
